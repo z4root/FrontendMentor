@@ -1,6 +1,6 @@
 # Social links profile
 
-### Live Site [View Live Demo](https://z4root.github.io/Exercises/newbie/social-links-profile-main/build/index.html)
+### Live Site [View Live Demo](https://z4root.github.io/FrontendMentor/noob/social-card/build/index.html)
 
 ---
 
